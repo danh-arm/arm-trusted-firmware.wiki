@@ -3,6 +3,8 @@ information that cannot be found in the in-source documentation.
 
 Please use the [GitHub issue tracker] for any feedback on this wiki.
 
+TEST CHANGE
+
 Contents:
 *   [Security Centre](ARM-Trusted-Firmware-Security-Centre)
 *   [Coding Guidelines](ARM-Trusted-Firmware-Coding-Guidelines)
